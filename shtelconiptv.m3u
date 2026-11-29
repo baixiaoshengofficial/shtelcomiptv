@@ -489,6 +489,9 @@ https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 #EXTINF:-1 tvg-name="新唐人亚太台" group-title="台湾频道",新唐人亚太台 [官方CDN]
 https://live.ntdtv.com/aplive200/playlist.m3u8
 
+#EXTINF:-1 tvg-name="三立新闻台" group-title="台湾频道",三立新闻台HD [公网中转]
+http://125.227.210.55:3022/VideoInput/play.ts
+
 #EXTINF:-1 tvg-name="NHK WORLD-JAPAN" group-title="日本频道",NHK WORLD-JAPANHD [官方CDN]
 https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8
 
@@ -554,6 +557,18 @@ https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
 
 #EXTINF:-1 tvg-name="TUY テレビユー山形" group-title="日本频道",TUY テレビユー山形HD [公网中转]
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/hevc_1080_high/stream.m3u8
+
+#EXTINF:-1 tvg-name="日本电视台 NTV" group-title="日本频道",日本电视台 NTV [公网中转]
+#EXTVLCOPT:http-referrer=https://mov3.co/en/ntv/
+https://ntv5.mov3.co/hls/ntv.m3u8
+
+#EXTINF:-1 tvg-name="TBS 电视台" group-title="日本频道",TBS 电视台 [公网中转]
+#EXTVLCOPT:http-referrer=https://mov3.co/en/tbs/
+https://tbs5.mov3.co/hls/tbs.m3u8
+
+#EXTINF:-1 tvg-name="东京电视台" group-title="日本频道",东京电视台 [公网中转]
+#EXTVLCOPT:http-referrer=https://mov3.co/en/tvtokyo/
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
 #EXTINF:-1 tvg-name="Arirang TV" group-title="韩国频道",Arirang TVHD [官方CDN]
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8

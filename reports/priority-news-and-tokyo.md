@@ -17,7 +17,7 @@
 ## 未收录
 
 - **TVBS 新闻**有一路可解码，但画面是 2025 年的内容。**东森新闻**的固定候选未取到节目。两台有各自的官方网页播放入口。[TVBS 新闻网](https://news.tvbs.com.tw/about-us) · [东森新闻直播页](https://news.ebc.net.tw/video)
-- **澳门莲花、澳亚卫视**没有通过固定源验证。现有节点里没有澳门出口，固定候选仅用香港节点初筛。莲花卫视官网使用短期签名的播放器入口。[澳门莲花卫视](https://www.lotustv.mo/) · [澳门有线频道表](https://www.macaucabletv.com/channels)
+- **澳门莲花、澳亚卫视**没有通过固定源验证。现有节点里没有澳门出口，固定候选仅用香港节点初筛。莲花卫视官网使用签名的播放器入口。[澳门莲花卫视](https://www.lotustv.mo/) · [澳门有线频道表](https://www.macaucabletv.com/channels)
 - **NHK 教育台**的固定候选无法下载媒体。NHK ONE 提供教育台同播。[NHK ONE 服务公告](https://prtimes.jp/main/html/rd/p/000000007.000160617.html)
 
 ## Clash

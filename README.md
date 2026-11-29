@@ -2,6 +2,10 @@
 
 日常使用文件：[`shtelconiptv.m3u`](shtelconiptv.m3u)。
 
+## 五个待补频道复查（2026-11-29）
+
+复查 TVBS 新闻、东森新闻、NHK 教育台、澳门莲花和澳亚卫视，记录固定候选与官方入口的验证结果。[五台复查报告](reports/five-channel-recheck.md)
+
 ## 三立新闻与日本三家地面台（2026-11-29）
 
 主播放列表现有 **270 条播放项**，含 150 条公网线路。新增三立新闻台、日视、TBS 和东京电视台。三条日本线路已写入 VLC 识别的 Referer 选项。[本轮实测报告](reports/priority-news-and-tokyo.md)

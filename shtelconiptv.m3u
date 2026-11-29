@@ -382,7 +382,7 @@ https://cdn.qd.je/163189/fhzw
 https://cdn3.indevs.in/stream/tvb/tvbp/
 
 #EXTINF:-1 tvg-name="港台电视33" group-title="港澳频道",港台电视33HD [官方CDN]
-https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-name="港台电视32" group-title="港澳频道",港台电视32HD [官方CDN]
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
@@ -495,11 +495,11 @@ https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-name="三立新闻台" group-title="台湾频道",三立新闻台HD [公网中转]
 http://125.227.210.55:3022/VideoInput/play.ts
 
-#EXTINF:-1 tvg-name="NHK WORLD-JAPAN" group-title="日本频道",NHK WORLD-JAPANHD [官方CDN]
-https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD-JAPAN" group-title="日本频道",NHK WORLD-JAPANHD [公网中转]
+https://cdn.pishow.tv/ott/live/455/master.m3u8
 
 #EXTINF:-1 tvg-name="GSTV 日本珠宝" group-title="日本频道",GSTV 日本珠宝HD [公网]
-https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
 
 #EXTINF:-1 tvg-name="Weathernews LiVE" group-title="日本频道",Weathernews LiVEHD [公网]
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
@@ -508,7 +508,7 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 
 #EXTINF:-1 tvg-name="QVC 日本" group-title="日本频道",QVC 日本HD [公网]
-https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
 
 #EXTINF:-1 tvg-name="Shop Channel 日本" group-title="日本频道",Shop Channel 日本HD [官方CDN]
 https://stream3.shopch.jp/HLS/master.m3u8
@@ -517,7 +517,7 @@ https://stream3.shopch.jp/HLS/master.m3u8
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 
 #EXTINF:-1 tvg-name="日本时代剧 TV" group-title="日本频道",日本时代剧 TVHD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master_3.m3u8
 
 #EXTINF:-1 tvg-name="Animax FREE 日本" group-title="日本频道",Animax FREE 日本HD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
@@ -529,7 +529,7 @@ https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
 
 #EXTINF:-1 tvg-name="Business Premium 日本" group-title="日本频道",Business Premium 日本HD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master_3.m3u8
 
 #EXTINF:-1 tvg-name="GOLF LIFE 日本" group-title="日本频道",GOLF LIFE 日本HD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
@@ -541,7 +541,7 @@ https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
 
 #EXTINF:-1 tvg-name="围棋将棋 Light" group-title="日本频道",围棋将棋 LightHD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master_3.m3u8
 
 #EXTINF:-1 tvg-name="日本料理频道" group-title="日本频道",日本料理频道HD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
@@ -553,7 +553,7 @@ https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
 
 #EXTINF:-1 tvg-name="观旅日本" group-title="日本频道",观旅日本HD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master_3.m3u8
 
 #EXTINF:-1 tvg-name="韓流チャンネル" group-title="日本频道",韓流チャンネルHD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
@@ -694,16 +694,16 @@ https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 https://noh-slb-samsung-fastcdn.uplus.co.kr/yna.stream/noll_index-v3-a1.m3u8
 
 #EXTINF:-1 tvg-name="NBC News NOW" group-title="美国频道",NBC News NOWHD [公网]
-https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+https://d1bl6tskrpq9ze.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_lgchannels-cdp-springserve/5736c3be-37ec-4ddb-bf50-7dcc36eda0e9/2.m3u8
 
 #EXTINF:-1 tvg-name="PBS KIDS" group-title="美国频道",PBS KIDSHD [官方CDN]
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est_2.m3u8
 
 #EXTINF:-1 tvg-name="Court TV" group-title="美国频道",Court TVHD [公网]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Create TV（MPT）" group-title="美国频道",Create TV（MPT）HD [公网]
-https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
+https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/chunklist_b1998000.m3u8
 
 #EXTINF:-1 tvg-name="FOX 35 奥兰多" group-title="美国频道",FOX 35 奥兰多HD [公网]
 https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
@@ -712,64 +712,64 @@ https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg
 https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Newsmax2" group-title="美国频道",Newsmax2HD [公网]
-https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
+https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist720P.m3u8
 
 #EXTINF:-1 tvg-name="PBS KMOS 密苏里" group-title="美国频道",PBS KMOS 密苏里HD [公网]
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 
 #EXTINF:-1 tvg-name="FOX Weather" group-title="美国频道",FOX WeatherHD [公网]
-https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
+https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather720.m3u8
 
 #EXTINF:-1 tvg-name="LiveNOW from FOX" group-title="美国频道",LiveNOW from FOXHD [公网]
-https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+https://pb-k5p02dtnr2162.akamaized.net/LiveNOW_from_FOX720.m3u8
 
 #EXTINF:-1 tvg-name="Scripps News" group-title="美国频道",Scripps NewsHD [公网]
-https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 
 #EXTINF:-1 tvg-name="Documentary+" group-title="美国频道",Documentary+HD [公网]
-https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
 
 #EXTINF:-1 tvg-name="PBS Nature" group-title="美国频道",PBS NatureHD [公网]
-https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
+https://d3mr43kyql7wgk.cloudfront.net/720p-vtt/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS Travel" group-title="美国频道",PBS TravelHD [公网]
-https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+https://d3hqevbyoxtkoi.cloudfront.net/720p-vtt/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS Antiques Roadshow" group-title="美国频道",PBS Antiques RoadshowHD [公网]
-https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
+https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/720p-cc/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS Retro" group-title="美国频道",PBS RetroHD [公网]
-https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/720p/index.m3u8
 
 #EXTINF:-1 tvg-name="Better Life Nature" group-title="美国频道",Better Life Nature [公网]
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 tvg-name="CBS News 24/7" group-title="美国频道",CBS News 24/7HD [官方CDN]
-https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master_24.m3u8
 
 #EXTINF:-1 tvg-name="WeatherNation 美国气象" group-title="美国频道",WeatherNation 美国气象HD [公网FAST]
-https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
 
 #EXTINF:-1 tvg-name="ABC News Live" group-title="美国频道",ABC News LiveHD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99951517/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951517&ads.xumo_streamId=99951517&ads.channelName=ABC&ads._fw_content_genre=News%2CN&ads.xumo_contentId=58&ads.xumo_contentName=ABC&ads.xumo_providerId=58&ads.xumo_providerName=ABC&ads.xumo_channelName=ABC&ads._fw_h_x_country=US&ads._fw_content_language=en&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/86498cbb-7da2-4917-bfc5-5feb2caacd53/5.m3u8
 
 #EXTINF:-1 tvg-name="Reuters 60" group-title="美国频道",Reuters 60HD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99951197/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951197&ads.xumo_streamId=99951197&ads.channelName=ReutersNow&ads._fw_content_genre=News%2CN%2CDN%2CLocal%2CLocalNews%2CNews-Local&ads.xumo_contentId=3850&ads.xumo_contentName=ReutersNow&ads.xumo_providerId=3850&ads.xumo_providerName=ReutersNow&ads.xumo_channelName=ReutersNow&ads._fw_h_x_country=US&ads._fw_content_language=en&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/47bf6675-c80e-4d2a-a494-52e6661e367e/0.m3u8
 
 #EXTINF:-1 tvg-name="BBC News 美国版" group-title="美国频道",BBC News 美国版HD [公网FAST]
-https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951298&ads.xumo_streamId=99951298&ads.channelName=amcbbcnews_us&ads._fw_content_genre=News%2CN%2CDN%2CLocal%2CLocalNews%2CNews-Local&ads.xumo_contentId=4023&ads.xumo_contentName=AMCBBCNews&ads.xumo_providerId=4023&ads.xumo_providerName=AMCBBCNews&ads._fw_content_language=en&ads.xumo_platform=web
+https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/cb42f031-4e0e-4476-93c7-a16d61757cd0/4.m3u8
 
 #EXTINF:-1 tvg-name="AccuWeather NOW" group-title="美国频道",AccuWeather NOWHD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99991649/hls/playlist.m3u8?ads.xumo_channelId=99991649&ads._fw_content_language=en&ads._fw_content_genre=News%2CN%2CDN%2CWeather%2CLocal%2CLocalNews%2CNews-Local&ads.xumo_contentId=2729&ads.xumo_contentName=AccuWeather&ads.xumo_providerId=2729&ads.xumo_providerName=AccuWeather&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/aae52ad1-1304-4202-b66a-c2535f0850b2/3.m3u8
 
 #EXTINF:-1 tvg-name="OAN Plus" group-title="美国频道",OAN PlusHD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99951404/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951404&ads.xumo_streamId=99951404&ads.channelName=HerringNetworksOANPlus&ads._fw_content_genre=News%2CN%2CDN%2CLocal%2CLocalNews%2CNews-Local&ads.xumo_contentId=4216&ads.xumo_contentName=HerringNetworksOANPlus&ads.xumo_providerId=4216&ads.xumo_providerName=HerringNetworksOANPlus&ads.xumo_channelName=HerringNetworksOANPlus&ads._fw_h_x_country=US&ads._fw_content_language=en&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9831ec24-d6b3-426e-bd6e-bdc93fe5469e/1.m3u8
 
 #EXTINF:-1 tvg-name="ABC 20/20" group-title="美国频道",ABC 20/20HD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99951518/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951518&ads.xumo_streamId=99951518&ads.channelName=ABCNews2020&ads._fw_content_genre=News%2CN&ads.xumo_contentId=4384&ads.xumo_contentName=ABCNews2020&ads.xumo_providerId=4384&ads.xumo_providerName=ABCNews2020&ads.xumo_channelName=ABCNews2020&ads._fw_h_x_country=US&ads._fw_content_language=en&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9ea7a603-acec-459d-8632-009dfbe9c254/5.m3u8
 
 #EXTINF:-1 tvg-name="History & Warfare" group-title="美国频道",History & WarfareHD [公网FAST]
-https://dbrb49pjoymg4.cloudfront.net/10001/99951560/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951560&ads.xumo_streamId=99951560&ads.channelName=BlueAntMediaHistoryWarfare&ads._fw_content_genre=Documentary%2CHistory%2CWar%2CBiography%2CDO%2CDN%2CIAB1%2CIAB1-5%2CIAB1-7&ads.xumo_contentId=4465&ads.xumo_contentName=BlueAntMediaHistoryWarfare&ads.xumo_providerId=4465&ads.xumo_providerName=BlueAntMediaHistoryWarfare&ads.xumo_channelName=BlueAntMediaHistoryWarfare&ads._fw_h_x_country=US&ads._fw_content_language=en&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c6a9d499-db0b-4edd-ab24-cbd35b89023a/1.m3u8
 
 #EXTINF:-1 tvg-id="67" tvg-name="CGTN" tvg-logo="https://epg.deny.vip/cctv/CGTN.png" group-title="国际频道",CGTN
 http://192.168.100.252:5678/udp/233.18.204.28:5140
@@ -790,16 +790,16 @@ https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
 https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/master.m3u8
 
 #EXTINF:-1 tvg-name="RTHK第三台" group-title="广播电台",RTHK第三台 [EMOS]
-https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/master.m3u8
+https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8
 
 #EXTINF:-1 tvg-name="RTHK第四台" group-title="广播电台",RTHK第四台 [EMOS]
-https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8
+https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/index_64_a.m3u8
 
 #EXTINF:-1 tvg-name="RTHK第五台" group-title="广播电台",RTHK第五台 [EMOS]
 https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8
 
 #EXTINF:-1 tvg-name="RTHK普通话台" group-title="广播电台",RTHK普通话台 [EMOS]
-https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
+https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u8
 
 #EXTINF:-1 tvg-name="央广购物" group-title="购物频道",央广购物HD [组播]
 http://192.168.100.252:5678/udp/233.18.204.39:5140

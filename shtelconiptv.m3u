@@ -441,6 +441,9 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-name="天映电影" group-title="港澳频道",天映电影HD [公网中转]
 https://cdn3.indevs.in/stream/live/typd/
 
+#EXTINF:-1 tvg-name="澳门莲花卫视" group-title="港澳频道",澳门莲花卫视HD [官方CDN]
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=136c7113ac017a12dfa4c692dead8df9-372b7bdf64113a10a0f7acda1f7abf1e&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
+
 #EXTINF:-1 tvg-name="TVBS欢乐节目线路" group-title="台湾频道",TVBS欢乐节目线路HD [公网中转]
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 

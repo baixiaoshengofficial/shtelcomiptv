@@ -460,7 +460,7 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 https://live.streamingfast.net/osmflivech2.m3u8
 
 #EXTINF:-1 tvg-name="人间卫视" group-title="台湾频道",人间卫视HD [公网]
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist.m3u8
 
 #EXTINF:-1 tvg-name="大立电视台" group-title="台湾频道",大立电视台HD [官方CDN]
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
@@ -472,19 +472,19 @@ http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 
 #EXTINF:-1 tvg-name="台视主频" group-title="台湾频道",台视主频HD [公网中转]
-http://211.72.174.95:8112/0.ts
+http://211-72-174-95.hinet-ip.hinet.net:8112/0.ts
 
 #EXTINF:-1 tvg-name="中视主频" group-title="台湾频道",中视主频HD [公网中转]
-http://211.72.174.95:8113/0.ts
+http://211-72-174-95.hinet-ip.hinet.net:8113/0.ts
 
 #EXTINF:-1 tvg-name="华视主频" group-title="台湾频道",华视主频HD [公网中转]
-http://211.72.174.95:8114/0.ts
+http://211-72-174-95.hinet-ip.hinet.net:8114/0.ts
 
 #EXTINF:-1 tvg-name="民视主频" group-title="台湾频道",民视主频HD [公网中转]
-http://211.72.174.95:8115/0.ts
+http://211-72-174-95.hinet-ip.hinet.net:8115/0.ts
 
 #EXTINF:-1 tvg-name="公视主频" group-title="台湾频道",公视主频HD [公网中转]
-http://211.72.174.95:8116/0.ts
+http://211-72-174-95.hinet-ip.hinet.net:8116/0.ts
 
 #EXTINF:-1 tvg-name="唯心电视台" group-title="台湾频道",唯心电视台 [公网]
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8

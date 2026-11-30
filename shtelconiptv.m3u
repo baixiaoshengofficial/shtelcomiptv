@@ -387,8 +387,8 @@ https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPla
 #EXTINF:-1 tvg-name="港台电视32" group-title="港澳频道",港台电视32HD [官方CDN]
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 
-#EXTINF:-1 tvg-name="港台电视34" group-title="港澳频道",港台电视34HD [官方CDN]
-https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-name="港台电视34" group-title="港澳频道",港台电视34 [官方CDN]
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream03/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-name="澳视澳门" group-title="港澳频道",澳视澳门HD [官方CDN]
 https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
@@ -453,8 +453,8 @@ https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-name="客家电视台" group-title="台湾频道",客家电视台HD [公网中转]
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 
-#EXTINF:-1 tvg-name="CGNTV 中文台" group-title="台湾频道",CGNTV 中文台HD [公网]
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-name="CGNTV 中文台" group-title="台湾频道",CGNTV 中文台 [公网]
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_2.m3u8
 
 #EXTINF:-1 tvg-name="GOOD 2" group-title="台湾频道",GOOD 2HD [公网]
 https://live.streamingfast.net/osmflivech2.m3u8
@@ -505,13 +505,13 @@ https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f9
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 
 #EXTINF:-1 tvg-name="NHK 综合台" group-title="日本频道",NHK 综合台HD [公网中转]
-https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/hevc_1080_high/stream.m3u8
 
 #EXTINF:-1 tvg-name="QVC 日本" group-title="日本频道",QVC 日本HD [公网]
 https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
 
 #EXTINF:-1 tvg-name="Shop Channel 日本" group-title="日本频道",Shop Channel 日本HD [官方CDN]
-https://stream3.shopch.jp/HLS/master.m3u8
+https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
 
 #EXTINF:-1 tvg-name="樱桃电视台" group-title="日本频道",樱桃电视台HD [公网中转]
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8

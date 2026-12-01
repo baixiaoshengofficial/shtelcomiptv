@@ -376,7 +376,7 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream03/streamPla
 https://cdn.qd.je/163189/fhzx
 
 #EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="港澳频道",凤凰卫视中文台HD [公网中转]
-https://cdn.qd.je/163189/fhzw
+http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 
 #EXTINF:-1 tvg-name="TVB Plus" group-title="港澳频道",TVB PlusHD [公网中转]
 https://cdn3.indevs.in/stream/tvb/tvbp/

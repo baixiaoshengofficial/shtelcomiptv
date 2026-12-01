@@ -369,8 +369,8 @@ http://218.13.170.98:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="TVB翡翠台" group-title="港澳频道",TVB翡翠台HD [公网中转]
 https://cdn3.indevs.in/stream/tvb/fct/
 
-#EXTINF:-1 tvg-name="港台电视31" group-title="港澳频道",港台电视31HD [官方CDN]
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="港台电视31" group-title="港澳频道",港台电视31 [官方CDN]
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream03/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="港澳频道",凤凰卫视资讯台HD [公网中转]
 https://cdn.qd.je/163189/fhzx
@@ -508,7 +508,7 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/hevc_1080_high/stream.m3u8
 
 #EXTINF:-1 tvg-name="QVC 日本" group-title="日本频道",QVC 日本HD [公网]
-https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 
 #EXTINF:-1 tvg-name="Shop Channel 日本" group-title="日本频道",Shop Channel 日本HD [官方CDN]
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
@@ -519,8 +519,8 @@ https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156feb
 #EXTINF:-1 tvg-name="日本时代剧 TV" group-title="日本频道",日本时代剧 TVHD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master_3.m3u8
 
-#EXTINF:-1 tvg-name="Animax FREE 日本" group-title="日本频道",Animax FREE 日本HD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 tvg-name="Animax FREE 日本" group-title="日本频道",Animax FREE 日本 [公网FAST]
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master_2.m3u8
 
 #EXTINF:-1 tvg-name="Lemino TV" group-title="日本频道",Lemino TVHD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
@@ -534,8 +534,8 @@ https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master_3.m3u8
 #EXTINF:-1 tvg-name="GOLF LIFE 日本" group-title="日本频道",GOLF LIFE 日本HD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 
-#EXTINF:-1 tvg-name="九州全览" group-title="日本频道",九州全览HD [公网FAST]
-https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-name="九州全览" group-title="日本频道",九州全览 [公网FAST]
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master_2.m3u8
 
 #EXTINF:-1 tvg-name="PIA 落语" group-title="日本频道",PIA 落语HD [公网FAST]
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
@@ -583,7 +583,7 @@ https://stream8.cinerama.uz/1448/playlist.m3u8
 https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 
 #EXTINF:-1 tvg-name="EBS 2TV" group-title="韩国频道",EBS 2TV [官方CDN]
-https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?
 
 #EXTINF:-1 tvg-name="EBS Kids" group-title="韩国频道",EBS Kids [官方CDN]
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
